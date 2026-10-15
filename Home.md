@@ -1,12 +1,13 @@
 # mycelium documentation
 
-DMPhx's personal fork of [corveck79/mycelium](https://github.com/corveck79/mycelium), connecting watchlists, requests, and a Jellyfin library.
+[Product brochure](https://github.com/dmphx/mycelium#readme) · [Source repository](https://github.com/dmphx/mycelium)
 
-## Start with the maintained guides
+## Choose a guide
 
-- [Technical reference](https://github.com/dmphx/mycelium/blob/main/DEVELOPMENT.md)
-- [Versioned documentation](https://github.com/dmphx/mycelium/tree/main/docs)
-- [Changelog](https://github.com/dmphx/mycelium/blob/main/CHANGELOG.md)
-- [License](https://github.com/dmphx/mycelium/blob/main/LICENSE)
+- [Technical reference](Guide-Technical-reference)
+This is DMPhx’s personal fork of [corveck79/mycelium](https://github.com/corveck79/mycelium). Upstream attribution and license terms remain in the maintained source. See the [versioned documentation](https://github.com/dmphx/mycelium/tree/main/docs), [changelog](https://github.com/dmphx/mycelium/blob/main/CHANGELOG.md), and [license](https://github.com/dmphx/mycelium/blob/main/LICENSE).
 
-The repository holds the maintained documentation source. Wiki editions are published from that versioned material, with upstream attribution preserved.
+
+## Documentation editions
+
+These pages are published from the repository’s versioned guides at `5d702c54103b`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
