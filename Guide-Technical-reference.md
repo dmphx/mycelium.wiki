@@ -1,8 +1,8 @@
-> Published from [DEVELOPMENT.md](https://github.com/dmphx/mycelium/blob/5d702c54103bbb3e674f1f2839044d8756c8d3c0/DEVELOPMENT.md) at `5d702c54103b`. [Maintained source](https://github.com/dmphx/mycelium/blob/main/DEVELOPMENT.md). Edit the source and republish this edition.
+> Published from [DEVELOPMENT.md](https://github.com/dmphx/mycelium/blob/5a69e5857061682e044f3f5cdc5135fb1a6b95cc/DEVELOPMENT.md) at `5a69e5857061`. [Maintained source](https://github.com/dmphx/mycelium/blob/main/DEVELOPMENT.md). Edit the source and republish this edition.
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="myc3l1um: the hidden network beneath your media library" width="800"/>
+<img src="https://github.com/dmphx/mycelium/raw/5a69e5857061682e044f3f5cdc5135fb1a6b95cc/assets/banner.svg" alt="myc3l1um: the hidden network beneath your media library" width="800"/>
 
 <p>
   <a href="https://github.com/corveck79/mycelium/releases"><img src="https://img.shields.io/github/v/release/corveck79/mycelium?include_prereleases&color=22d3ee" alt="Release"/></a>
@@ -40,7 +40,7 @@
 ---
 
 <p align="center">
-  <img src="assets/screenshot-discover.png.png" alt="Mycelium Discover UI" width="900"/>
+  <img src="https://github.com/dmphx/mycelium/raw/5a69e5857061682e044f3f5cdc5135fb1a6b95cc/assets/screenshot-discover.png.png" alt="Mycelium Discover UI" width="900"/>
 </p>
 
 > [!NOTE]
@@ -423,7 +423,7 @@ Open **`http://<your-host>:8088`** - the setup wizard walks you through everythi
 
 ## 📖 Community guides
 
-- **[Proxmox / NAS install guide](https://github.com/dmphx/mycelium/blob/5d702c54103bbb3e674f1f2839044d8756c8d3c0/docs/install-guide.html)** - step-by-step for Proxmox LXC and Synology NAS.
+- **[Proxmox / NAS install guide](https://github.com/dmphx/mycelium/blob/5a69e5857061682e044f3f5cdc5135fb1a6b95cc/docs/install-guide.html)** - step-by-step for Proxmox LXC and Synology NAS.
   Written by [Ventrex](https://github.com/Ventrex07).
 
 ---
@@ -477,7 +477,7 @@ flowchart LR
 
 Most settings are hot-reloadable via the Settings tab. Only scheduler intervals require a restart.
 
-Full reference: [`.env.example`](https://github.com/dmphx/mycelium/blob/5d702c54103bbb3e674f1f2839044d8756c8d3c0/.env.example). Key variables:
+Full reference: [`.env.example`](.env.example). Key variables:
 
 | Variable | Default | Purpose |
 |---|---|---|
@@ -527,7 +527,7 @@ currently integrated.
 | `GET /health/discord/v1/summary` | Sanitized health, request, playability, dependency, and TorBox counts |
 | `GET /health/discord/v1/events` | Cursor-based activity without paths, hashes, URLs, or requester identity |
 
-A ready-made Grafana dashboard lives at [`assets/grafana-dashboard.json`](https://github.com/dmphx/mycelium/blob/5d702c54103bbb3e674f1f2839044d8756c8d3c0/assets/grafana-dashboard.json).
+A ready-made Grafana dashboard lives at [`assets/grafana-dashboard.json`](assets/grafana-dashboard.json).
 
 ---
 
@@ -612,7 +612,7 @@ PRs and issues welcome. Keep changes focused, run the tests in `tests/`, and don
 
 ## 📜 License
 
-[MIT](https://github.com/dmphx/mycelium/blob/5d702c54103bbb3e674f1f2839044d8756c8d3c0/LICENSE). Do whatever, just don't blame me if your library disappears.
+[MIT](https://github.com/dmphx/mycelium/blob/5a69e5857061682e044f3f5cdc5135fb1a6b95cc/LICENSE). Do whatever, just don't blame me if your library disappears.
 
 If you use Mycelium or build on top of it, a mention or link back to [github.com/corveck79/mycelium](https://github.com/corveck79/mycelium) is appreciated.
 

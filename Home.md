@@ -10,4 +10,4 @@ This is DMPhx’s personal fork of [corveck79/mycelium](https://github.com/corve
 
 ## Documentation editions
 
-These pages are published from the repository’s versioned guides at `5d702c54103b`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
+These pages are published from the repository’s versioned guides at `5a69e5857061`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
